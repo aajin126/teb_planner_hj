@@ -1,0 +1,69 @@
+Index: param/param_teb/teb_local_planner_params.yaml
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.BaseRevisionTextPatchEP
+<+>TebLocalPlannerROS:\n  odom_topic: odom\n  map_frame: map\n\n  # Trajectory\n  teb_autosize: True \n  dt_ref: 0.55 # Desired temporal resolution of the trajectory (the trajectory is not fixed to dt_ref since the temporal resolution is part of the optimization, but the trajectory will be resized between iterations if dt_ref +-dt_hysteresis is violated.\n  dt_hysteresis: 0.1 #Hysteresis for automatic resizing depending on the current temporal resolution, usually approx. 10% of dt_ref is recommended \n  min_samples: 3\n  global_plan_overwrite_orientation: True\n  global_plan_viapoint_sep: -1.0\n  max_global_plan_lookahead_dist: 5.0\n  force_reinit_new_goal_dist: 1.0\n  feasibility_check_no_poses: 10 #5\n  publish_feedback: False\n  shrink_horizon_backup: True\n  allow_init_with_backwards_motion: False\n  exact_arc_length: False\n  shrink_horizon_min_duration: 10\n\n  # Robot\n  max_vel_x: 0.6\n  max_vel_x_backwards: 0.1\n  max_vel_y: 0.0\n  max_vel_theta: 1.2 #1.82 #0.9\n  acc_lim_x: 0.7\n  acc_lim_y: 0.0\n  acc_lim_theta: 0.5 #1.5 #2.0 #0.9\n  min_turning_radius: 0.0         # Not used in diff\n  wheelbase: 0.0                  # Not used in diff\n  cmd_angle_instead_rotvel: false # Not used in diff\n  footprint_model:\n    type: \"polygon\"\n    vertices: [[-0.2025, -0.2025], [-0.2025, 0.2025], [0.2025, 0.2025], [0.2025, -0.2025]]\n \n  # GoalTolerance\n  xy_goal_tolerance: 0.3 #0.1\n  yaw_goal_tolerance: 0.5 #0.2\n  free_goal_vel: False\n  complete_global_plan: True\n\n  # Obstacles\n  min_obstacle_dist: 0.13 #0.23 \n  include_costmap_obstacles: True\n  costmap_obstacles_behind_robot_dist: 1.0\n  inflation_dist: 0.21\n  include_dynamic_obstacles: True\n  dynamic_obstacle_inflation_dist: 0.6\n  legacy_obstacle_association: False\n  obstacle_association_force_inclusion_factor: 1.0\n  obstacle_association_cutoff_factor: 7.0\n\n#costmap_converter_plugin: \"\" \n#costmap_converter_plugin: \"costmap_converter::CostmapToPolygonsDBSMCCH\"\n#costmap_converter_plugin: \"costmap_converter::CostmapToLinesDBSRANSAC\"\n#costmap_converter_plugin: \"costmap_converter::CostmapToLinesDBSMCCH\"\n#costmap_converter_plugin: \"costmap_converter::CostmapToPolygonsDBSConcaveHull\"\n#costmap_converter_spin_thread: True\n#costmap_converter_rate: 5.0\n\n# Optimization\n  no_inner_iterations: 5\n  no_outer_iterations: 4\n  optimization_activate: True\n  optimization_verbose: False\n  penalty_epsilon: 0.03\n#obstacle_cost_exponent: 4\n  weight_max_vel_x: 2.0\n  weight_max_vel_y: 0.0\n  weight_max_vel_theta: 1.0\n  weight_acc_lim_x: 1.0\n  weight_acc_lim_y: 0.0\n  weight_acc_lim_theta: 1.0\n  weight_kinematics_nh: 1000.0\n  weight_kinematics_forward_drive: 100.0 \n  weight_kinematics_turning_radius: 2.0\n  weight_optimaltime: 10.0 #must be > 0\n  weight_shortest_path: 10.0\n  #weight_obstacle: 10.0\n  weight_inflation: 0.1\n  weight_dynamic_obstacle: 10.0\n  weight_dynamic_obstacle_inflation: 0.2\n  weight_velocity_obstacle_ratio : 1.5 #change\n  weight_viapoint: 100.0\n  weight_medialpoint: 500.0\n  weight_adapt_factor: 2.0\n\n# Homotopy Class Planner\n  enable_homotopy_class_planning: False\n  enable_multithreading: True\n  max_number_classes: 4\n  selection_cost_hysteresis: 1.0\n#selection_prefer_initial_plan: 0.9\n  selection_obst_cost_scale: 100.0\n  selection_viapoint_cost_scale: 1.0\n  selection_alternative_time_cost: False\n  \n  roadmap_graph_no_samples: 15\n  roadmap_graph_area_width: 6\n#roadmap_graph_area_length_scale: 1.0\n  h_signature_prescaler: 1.0\n  h_signature_threshold: 0.1\n  visualize_hc_graph: False\n#visualize_with_time_as_z_axis_scale: False\n  viapoints_all_candidates: True\n  switching_blocking_period: 0.0\n#obstacle_heading_threshold: 0.45\n#delete_detours_backwards: True\n#max_ratio_detours_duration_best_duration: 3.0\n\n  # Recovery\n  shrink_horizon_backup: True\n  shrink_horizon_min_duration: 10\n  oscillation_recovery: True\n  oscillation_v_eps: 0.1\n  oscillation_omega_eps: 0.1\n  oscillation_recovery_min_duration: 10\n  oscillation_filter_duration: 10\n
+Subsystem: com.intellij.openapi.diff.impl.patch.CharsetEP
+<+>UTF-8
+===================================================================
+diff --git a/param/param_teb/teb_local_planner_params.yaml b/param/param_teb/teb_local_planner_params.yaml
+--- a/param/param_teb/teb_local_planner_params.yaml	(revision 09173afb591c29bee3c80568a77a82b37d6a3a8f)
++++ b/param/param_teb/teb_local_planner_params.yaml	(date 1750223873470)
+@@ -4,14 +4,14 @@
+ 
+   # Trajectory
+   teb_autosize: True 
+-  dt_ref: 0.55 # Desired temporal resolution of the trajectory (the trajectory is not fixed to dt_ref since the temporal resolution is part of the optimization, but the trajectory will be resized between iterations if dt_ref +-dt_hysteresis is violated.
++  dt_ref: 0.3 # Desired temporal resolution of the trajectory (the trajectory is not fixed to dt_ref since the temporal resolution is part of the optimization, but the trajectory will be resized between iterations if dt_ref +-dt_hysteresis is violated.
+   dt_hysteresis: 0.1 #Hysteresis for automatic resizing depending on the current temporal resolution, usually approx. 10% of dt_ref is recommended 
+   min_samples: 3
+   global_plan_overwrite_orientation: True
+   global_plan_viapoint_sep: -1.0
+   max_global_plan_lookahead_dist: 5.0
+   force_reinit_new_goal_dist: 1.0
+-  feasibility_check_no_poses: 10 #5
++  feasibility_check_no_poses: 5
+   publish_feedback: False
+   shrink_horizon_backup: True
+   allow_init_with_backwards_motion: False
+@@ -31,19 +31,19 @@
+   cmd_angle_instead_rotvel: false # Not used in diff
+   footprint_model:
+     type: "polygon"
+-    vertices: [[-0.2025, -0.2025], [-0.2025, 0.2025], [0.2025, 0.2025], [0.2025, -0.2025]]
++    vertices: [[-0.18, -0.18], [-0.18, 0.18], [0.18, 0.18], [0.18, -0.18]]
+  
+   # GoalTolerance
+   xy_goal_tolerance: 0.3 #0.1
+-  yaw_goal_tolerance: 0.5 #0.2
++  yaw_goal_tolerance: 3.14 #0.2
+   free_goal_vel: False
+   complete_global_plan: True
+ 
+   # Obstacles
+-  min_obstacle_dist: 0.13 #0.23 
++  min_obstacle_dist: 0.1 #0.23 
+   include_costmap_obstacles: True
+   costmap_obstacles_behind_robot_dist: 1.0
+-  inflation_dist: 0.21
++  inflation_dist: 0.15
+   include_dynamic_obstacles: True
+   dynamic_obstacle_inflation_dist: 0.6
+   legacy_obstacle_association: False
+@@ -75,14 +75,14 @@
+   weight_kinematics_forward_drive: 100.0 
+   weight_kinematics_turning_radius: 2.0
+   weight_optimaltime: 10.0 #must be > 0
+-  weight_shortest_path: 10.0
+-  #weight_obstacle: 10.0
++#weight_shortest_path: 10.0
++  weight_obstacle: 5.0
+   weight_inflation: 0.1
+   weight_dynamic_obstacle: 10.0
+   weight_dynamic_obstacle_inflation: 0.2
+   weight_velocity_obstacle_ratio : 1.5 #change
+   weight_viapoint: 100.0
+-  weight_medialpoint: 500.0
++  weight_medialpoint: 1000.0
+   weight_adapt_factor: 2.0
+ 
+ # Homotopy Class Planner
