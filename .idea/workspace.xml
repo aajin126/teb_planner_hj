@@ -6,10 +6,6 @@
   <component name="ChangeListManager">
     <list default="true" id="a534ab83-8e40-4509-8dc0-a757ad039996" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/param/param_teb/costmap_common_params.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/param/param_teb/costmap_common_params.yaml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/param/param_teb/global_costmap_params.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/param/param_teb/global_costmap_params.yaml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/param/param_teb/local_costmap_params.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/param/param_teb/local_costmap_params.yaml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/param/param_teb/teb_local_planner_params.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/param/param_teb/teb_local_planner_params.yaml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
