@@ -6,6 +6,9 @@
   <component name="ChangeListManager">
     <list default="true" id="a534ab83-8e40-4509-8dc0-a757ad039996" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/param/param_teb/costmap_common_params.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/param/param_teb/costmap_common_params.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/param/param_teb/global_costmap_params.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/param/param_teb/global_costmap_params.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/param/param_teb/local_costmap_params.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/param/param_teb/local_costmap_params.yaml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/param/param_teb/teb_local_planner_params.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/param/param_teb/teb_local_planner_params.yaml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -14,6 +17,11 @@
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
   <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="master" />
+      </map>
+    </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
   <component name="ProjectColorInfo">{
@@ -24,15 +32,15 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "git-widget-placeholder": "sparse",
-    "last_opened_file_path": "/home/glab/catkin_ws/src/teb_planner_hj"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;sparse&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/home/glab/catkin_ws/src/teb_planner_hj&quot;
   }
-}]]></component>
+}</component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
