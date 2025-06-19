@@ -11,3 +11,4 @@ Goal 4: 2.84 meters, 18.68 seconds
 Goal 5: 4.93 meters, 28.16 seconds
 Goal 8: 15.27 meters, 62.12 seconds
 Goal 10: 8.62 meters, 36.48 seconds
+Goal 2: 2.19 meters, 5.95 seconds
