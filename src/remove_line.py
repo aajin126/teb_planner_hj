@@ -10,4 +10,4 @@ def remove_execution_time_lines(input_path, output_path):
     print(f"Filtered file saved to {output_path}")
 
 
-remove_execution_time_lines("execution_time_new.txt", "execution_time_new_dfiltered.txt")
+remove_execution_time_lines("execution_time.txt", "execution_time_ori_free.txt")
