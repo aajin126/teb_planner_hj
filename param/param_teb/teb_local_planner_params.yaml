@@ -43,7 +43,7 @@ TebLocalPlannerROS:
   min_obstacle_dist: 0.15 #0.23
   include_costmap_obstacles: True
   costmap_obstacles_behind_robot_dist: 1.0
-  inflation_dist: 0.21
+  inflation_dist: 0.15
   include_dynamic_obstacles: True
   dynamic_obstacle_inflation_dist: 0.6
   legacy_obstacle_association: False
