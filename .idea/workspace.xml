@@ -5,40 +5,17 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="a534ab83-8e40-4509-8dc0-a757ad039996" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/src/viz_traj.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/launch/includes/rviz_config/autoexplorer_small_envs.rviz" beforeDir="false" afterPath="$PROJECT_DIR$/launch/includes/rviz_config/autoexplorer_small_envs.rviz" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/param/param_teb/teb_local_planner_params.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/param/param_teb/teb_local_planner_params.yaml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/path_1.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/path_10.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/path_2.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/path_3.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/path_4.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/path_5.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/path_6.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/path_7.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/path_8.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/path_9.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/path_debug.log" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/path_selection.gif" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/potarr_window.gif" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
-  <component name="FileTemplateManagerImpl">
-    <option name="RECENT_TEMPLATES">
-      <list>
-        <option value="Python Script" />
-      </list>
-    </option>
-  </component>
   <component name="Git.Settings">
     <option name="RECENT_BRANCH_BY_REPOSITORY">
       <map>
-        <entry key="$PROJECT_DIR$" value="master" />
+        <entry key="$PROJECT_DIR$" value="sparse" />
       </map>
     </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
@@ -56,7 +33,7 @@
     &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;sparse&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
     &quot;last_opened_file_path&quot;: &quot;/home/glab/catkin_ws/src/teb_planner_hj&quot;
   }
 }</component>
