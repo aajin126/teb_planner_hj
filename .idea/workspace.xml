@@ -5,17 +5,35 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="a534ab83-8e40-4509-8dc0-a757ad039996" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Checkout_at_6_19_25,_3_15 PM_[Changes]/shelved.patch" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Checkout_at_6_19_25,_3_20 PM_[Changes]/shelved.patch" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Checkout_at_6_19_25__3_15PM__Changes_.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Checkout_at_6_19_25__3_20PM__Changes_.xml" beforeDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/viz_traj.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/launch/includes/rviz_config/autoexplorer_small_envs.rviz" beforeDir="false" afterPath="$PROJECT_DIR$/launch/includes/rviz_config/autoexplorer_small_envs.rviz" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/param/param_teb/teb_local_planner_params.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/param/param_teb/teb_local_planner_params.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/path_1.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/path_10.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/path_2.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/path_3.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/path_4.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/path_5.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/path_6.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/path_7.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/path_8.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/path_9.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/path_debug.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/path_selection.gif" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/potarr_window.gif" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
   </component>
   <component name="Git.Settings">
     <option name="RECENT_BRANCH_BY_REPOSITORY">
@@ -45,7 +63,7 @@
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-python-sdk-890ed5b35930-d9c5bdb153f4-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-251.23774.444" />
+        <option value="bundled-python-sdk-41e8cd69c857-64d779b69b7a-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-251.26927.90" />
       </set>
     </attachedChunks>
   </component>
