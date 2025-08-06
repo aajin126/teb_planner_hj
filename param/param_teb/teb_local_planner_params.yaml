@@ -4,15 +4,15 @@ TebLocalPlannerROS:
 
   # Trajectory
   teb_autosize: True
-  dt_ref: 0.7 # Desired temporal resolution of the trajectory (the trajectory is not fixed to dt_ref since the temporal resolution is part of the optimization, but the trajectory will be resized between iterations if dt_ref +-dt_hysteresis is violated.
+  dt_ref: 0.8 # Desired temporal resolution of the trajectory (the trajectory is not fixed to dt_ref since the temporal resolution is part of the optimization, but the trajectory will be resized between iterations if dt_ref +-dt_hysteresis is violated.
   dt_hysteresis: 0.1 #Hysteresis for automatic resizing depending on the current temporal resolution, usually approx. 10% of dt_ref is recommended
   min_samples: 3
   global_plan_overwrite_orientation: True
   global_plan_viapoint_sep: -1.0
   safe_points_ordered: True
-  max_global_plan_lookahead_dist: 5.0
+  max_global_plan_lookahead_dist: 2.0
   force_reinit_new_goal_dist: 1.0
-  feasibility_check_no_poses: 5
+  feasibility_check_no_poses: 1
   publish_feedback: False
   shrink_horizon_backup: True
   allow_init_with_backwards_motion: False
@@ -20,13 +20,13 @@ TebLocalPlannerROS:
   shrink_horizon_min_duration: 10
 
   # Robot
-  max_vel_x: 0.7
+  max_vel_x: 0.3
   max_vel_x_backwards: 0.1
   max_vel_y: 0.0
-  max_vel_theta: 1.8 #1.82 #0.9
-  acc_lim_x: 0.7
+  max_vel_theta: 0.3 #1.82 #0.9
+  acc_lim_x: 0.3
   acc_lim_y: 0.0
-  acc_lim_theta: 0.9 #1.5 #2.0 #0.9
+  acc_lim_theta: 0.3 #1.5 #2.0 #0.9
   min_turning_radius: 0.0         # Not used in diff
   wheelbase: 0.0                  # Not used in diff
   cmd_angle_instead_rotvel: false # Not used in diff
@@ -73,9 +73,9 @@ TebLocalPlannerROS:
   weight_acc_lim_y: 0.0
   weight_acc_lim_theta: 1.0
   weight_kinematics_nh: 1000.0
-  weight_kinematics_forward_drive: 100.0
+  weight_kinematics_forward_drive: 500.0
   weight_kinematics_turning_radius: 0.0
-  weight_optimaltime: 0.5 #must be > 0
+  weight_optimaltime: 5.0 #must be > 0
   weight_shortest_path: 0.0
   weight_obstacle: 50.0
   weight_inflation: 0.1

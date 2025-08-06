@@ -5,503 +5,10 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="a534ab83-8e40-4509-8dc0-a757ad039996" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/src/costmap_viz.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/distmap_viz.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/perp_viz.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/pose_viz.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/tebpose_viz.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Checkout_at_7_28_25,_1_33 PM_[Changes]/shelved.patch" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Checkout_at_7_28_25__1_33PM__Changes_.xml" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/launch/includes/bag_former_hj.launch" beforeDir="false" afterPath="$PROJECT_DIR$/launch/includes/bag_former_hj.launch" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/launch/includes/rviz_config/autoexplorer_small_envs.rviz" beforeDir="false" afterPath="$PROJECT_DIR$/launch/includes/rviz_config/autoexplorer_small_envs.rviz" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/param/param_teb/local_costmap_params.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/param/param_teb/local_costmap_params.yaml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/param/param_teb/teb_local_planner_params.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/param/param_teb/teb_local_planner_params.yaml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/ distance_map.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/b_fail_list.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/b_list.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/bisection_log.txt" beforeDir="false" afterPath="$PROJECT_DIR$/src/bisection_log.txt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/distance_map_deadreck.cpp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/execution_time.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/execution_time_filtered.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/execution_time_filtered_.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/execution_time_new.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/execution_time_new_dfiltered.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/execution_time_new_dfiltered_.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_000.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_000_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_000_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_001.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_001_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_001_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_002.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_002_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_002_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_003.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_003_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_003_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_004.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_004_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_004_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_005.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_005_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_005_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_006.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_006_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_006_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_007.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_007_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_007_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_008.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_008_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_008_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_009.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_009_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_009_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_010.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_010_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_010_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_011.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_011_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_011_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_012.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_012_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_012_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_013.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_013_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_013_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_014.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_014_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_014_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_015.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_015_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_015_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_016.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_016_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_016_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_017.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_017_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_017_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_018.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_018_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_018_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_019.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_019_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_019_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_020.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_020_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_020_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_021.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_021_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_021_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_022.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_022_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_022_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_023.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_023_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_023_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_024.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_024_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_024_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_025.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_025_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_025_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_026.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_026_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_026_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_027.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_027_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_027_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_028.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_028_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_028_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_029.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_029_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_029_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_030.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_030_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_030_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_031.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_031_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_031_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_032.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_032_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_032_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_033.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_033_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_033_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_034.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_034_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_034_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_035.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_035_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_035_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_036.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_036_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_036_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_037.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_037_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_037_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_038.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_038_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_038_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_039.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_039_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_039_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_040.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_040_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_040_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_041.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_041_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_041_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_042.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_042_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_042_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_043.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_043_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_043_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_044.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_044_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_044_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_045.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_045_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_045_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_046.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_046_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_046_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_047.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_047_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_047_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_048.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_048_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_048_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_049.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_049_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_049_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_050.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_050_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_050_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_051.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_051_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_051_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_052.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_052_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_052_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_053.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_053_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_053_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_054.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_054_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_054_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_055.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_055_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_055_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_056.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_056_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_056_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_057.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_057_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_057_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_058.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_058_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_058_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_059.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_059_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_059_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_060.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_060_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_060_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_061.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_061_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_061_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_062.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_062_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_062_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_063.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_063_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_063_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_064.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_064_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_064_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_065.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_065_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_065_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_066.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_066_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_066_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_067.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_067_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_067_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_068.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_068_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_068_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_069.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_069_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_069_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_070.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_070_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_070_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_071.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_071_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_071_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_072.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_072_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_072_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_073.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_073_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_073_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_074.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_074_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_074_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_075.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_075_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_075_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_076.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_076_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_076_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_077.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_077_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_077_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_078.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_078_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_078_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_079.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_079_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_079_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_080.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_080_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_080_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_081.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_081_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_081_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_082.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_082_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_082_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_083.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_083_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_083_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_084.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_084_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_084_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_085.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_085_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_085_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_086.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_086_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_086_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_087.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_087_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_087_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_088.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_088_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_088_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_089.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_089_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_089_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_090.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_090_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_090_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_091.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_091_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_091_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_092.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_092_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_092_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_093.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_093_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_093_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_094.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_094_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_094_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_095.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_095_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_095_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_096.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_096_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_096_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_097.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_097_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_097_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_098.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_098_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_098_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_099.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_099_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_099_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_100.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_100_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_100_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_101.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_101_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_101_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_102.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_102_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_102_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_103.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_103_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_103_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_104.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_104_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_104_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_105.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_105_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_105_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_106.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_106_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_106_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_107.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_107_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_107_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_108.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_108_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_108_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_109.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_109_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_109_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_110.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_110_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_110_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_111.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_111_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_111_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_112.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_112_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_112_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_113.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_113_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_113_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_114.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_114_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_114_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_115.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_115_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_115_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_116.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_116_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_116_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_117.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_117_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_117_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_118.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_118_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_118_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_119.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_119_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_119_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_120.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_120_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_120_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_121.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_121_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_121_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_122.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_122_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_122_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_123.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_123_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_123_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_124.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_124_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_124_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_125.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_125_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_125_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_126.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_126_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_126_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_127.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_127_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_127_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_128.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_128_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_128_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_129.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_129_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_129_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_130.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_130_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_130_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_131.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_131_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_131_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_132.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_132_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_132_step_01.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_132_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_133.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_133_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_133_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_134.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_134_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_134_step_01.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_134_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_135.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_135_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_135_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_136.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_136_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_136_step_01.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_136_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_137.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_137_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_137_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_138.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_138_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_138_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_139.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_139_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_139_step_01.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_139_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_140.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_140_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_140_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_141.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_141_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_141_step_01.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_141_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_142.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_142_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_142_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_143.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_143_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_143_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_144.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_144_step_00.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/frames/cycle_144_step_02.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/log/navfn_animation.gif" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/log/navfn_debug.log" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/log/path_debug.log" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/log/path_selection.gif" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/log/potarr_window.gif" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/mb/path_1.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/mb/path_10.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/mb/path_2.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/mb/path_3.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/mb/path_4.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/mb/path_5.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/mb/path_6.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/mb/path_7.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/mb/path_8.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/mb/path_9.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/navfn_debug.log" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/obs.pgm" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/ori/path_1.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/ori/path_10.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/ori/path_2.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/ori/path_3.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/ori/path_4.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/ori/path_5.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/ori/path_6.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/ori/path_7.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/ori/path_8.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/ori/path_9.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/path_lengths.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/path_lengths_dwa.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/path_lengths_mb.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/path_lengths_ori.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/result_log.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/teb_staged_cycles.gif" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/world/maze.world" beforeDir="false" afterPath="$PROJECT_DIR$/world/maze.world" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/pose_viz.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/pose_viz.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/tebpose_viz.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/tebpose_viz.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -531,24 +38,71 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "Python.costmap_viz.executor": "Run",
-    "Python.distmap_viz.executor": "Run",
-    "Python.perp_viz.executor": "Run",
-    "Python.pose_viz.executor": "Run",
-    "Python.tebpose_viz.executor": "Run",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "git-widget-placeholder": "sparse",
-    "last_opened_file_path": "/home/glab/catkin_ws/src/teb_planner_hj"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Python.costmap_viz.executor&quot;: &quot;Run&quot;,
+    &quot;Python.distmap_viz.executor&quot;: &quot;Run&quot;,
+    &quot;Python.perp_viz.executor&quot;: &quot;Run&quot;,
+    &quot;Python.pose_viz.executor&quot;: &quot;Run&quot;,
+    &quot;Python.tebpose_viz.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;sparse&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/home/glab/catkin_ws/src/teb_planner_hj&quot;
   }
-}]]></component>
+}</component>
+  <component name="RunManager" selected="Python.tebpose_viz">
+    <configuration name="pose_viz" type="PythonConfigurationType" factoryName="Python" nameIsGenerated="true">
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/src" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <module name="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/src/pose_viz.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="tebpose_viz" type="PythonConfigurationType" factoryName="Python" nameIsGenerated="true">
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/src" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <module name="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/src/tebpose_viz.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+  </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-python-sdk-41e8cd69c857-64d779b69b7a-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-251.26927.90" />
+        <option value="bundled-python-sdk-b3ae9b5d7125-f0eec537fc84-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-252.23892.439" />
       </set>
     </attachedChunks>
   </component>
