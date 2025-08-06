@@ -1,10 +1,11 @@
+<!-- -->
 <launch>
 
     <arg name="record_cameras" default="true" />
     <node name="img_throttler" type="throttle" pkg="topic_tools" args="messages /camera/color/image_raw/compressed 10 /camera/color/image_throttle/compressed" />
 
     <node pkg="rosbag" type="record" name="rosbag_record_cam" 
-    args="record -o /media/former/FetchSSD/ subset_topics
+    args="record -o /media/former/FormerSSD/ subset_topics
 
     /curr_goal_shape
     /curr_goal_shape_array
@@ -20,6 +21,7 @@
     /move_base/TebLocalPlannerROS/teb_markers
     /move_base/TebLocalPlannerROS/teb_markers_array
     /move_base/TebLocalPlannerROS/teb_poses
+    /move_base/TebLocalPlannerROS/visualization_marker
     /move_base/cancel
     /move_base/current_goal
     /move_base/feedback
