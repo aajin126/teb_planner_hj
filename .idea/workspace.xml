@@ -7,6 +7,8 @@
     <list default="true" id="a534ab83-8e40-4509-8dc0-a757ad039996" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/param/param_teb/teb_local_planner_params.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/param/param_teb/teb_local_planner_params.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/pose_viz.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/pose_viz.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/tebpose_viz.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/tebpose_viz.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -112,6 +114,19 @@
       <option name="presentableId" value="Default" />
       <updated>1748417642534</updated>
     </task>
+    <task id="LOCAL-00001" summary="update param">
+      <option name="closed" value="true" />
+      <created>1754535879353</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1754535879354</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="update param" />
+    <option name="LAST_COMMIT_MESSAGE" value="update param" />
   </component>
 </project>

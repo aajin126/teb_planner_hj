@@ -4,16 +4,16 @@ import numpy as np
 
 # 원본 로그 텍스트
 log_text = """
------ Modified TEB pose -----
-TEB pose idx : 0 -> poses = x: 1.62974 y: -0.502441 theta: -1.81195
------ Modified TEB pose -----
-TEB pose idx : 1 -> poses = x: 1.575 y: -0.725 theta: -1.03182
------ Modified TEB pose -----
-TEB pose idx : 2 -> poses = x: 2.02142 y: -1.47146 theta: -0.981574
------ Modified TEB pose -----
-TEB pose idx : 3 -> poses = x: 2.66834 y: -2.16872 theta: -0.665292
------ Modified TEB pose -----
-TEB pose idx : 4 -> poses = x: 2.81488 y: -2.30663 theta: -0.833661
+----- Final TEB pose -----
+TEB pose idx : 0 -> poses = x: 3.28188 y: -3.95206 theta: 0.138936
+----- Final TEB pose -----
+TEB pose idx : 1 -> poses = x: 3.46153 y: -3.96046 theta: -0.363101
+----- Final TEB pose -----
+TEB pose idx : 2 -> poses = x: 3.30536 y: -3.84316 theta: -0.00379082
+----- Final TEB pose -----
+TEB pose idx : 3 -> poses = x: 3.675 y: -4.325 theta: 1.31255
+----- Final TEB pose -----
+TEB pose idx : 4 -> poses = x: 3.61119 y: -4.81644 theta: -1.5708
 """
 
 # 파싱
@@ -37,7 +37,7 @@ xs = [p[0] for p in poses]
 ys = [p[1] for p in poses]
 ax.plot(xs, ys, 'r--', linewidth=1)
 
-ax.set_title("TEB Pose Visualization")
+ax.set_title("Initial TEB Pose Visualization")
 ax.set_xlabel("X")
 ax.set_ylabel("Y")
 plt.tight_layout()
