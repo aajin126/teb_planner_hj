@@ -17,7 +17,7 @@ TebLocalPlannerROS:
   global_plan_overwrite_orientation: True
   global_plan_viapoint_sep: -1.0
   safe_points_ordered: False
-  max_global_plan_lookahead_dist: 1.0
+  max_global_plan_lookahead_dist: 3.0
   force_reinit_new_goal_dist: 1.0
   feasibility_check_no_poses: 1
   publish_feedback: False
